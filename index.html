@@ -30,14 +30,13 @@
     .hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(245px,1fr);gap:clamp(1.75rem,6vw,5.5rem);align-items:center;padding-block:clamp(3rem,8vw,6.75rem)}
     .eyebrow{color:var(--accent);font-size:.77rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
     .hero .eyebrow{margin-bottom:1rem}
+    .hero-photo{margin:0;width:min(100%,370px);justify-self:end}
+    .hero-photo-frame{position:relative;overflow:hidden;aspect-ratio:1;border:1px solid var(--line);border-radius:15px}
+    /* Frame the speaker using a 620 × 620 crop from the original conference photograph. */
+    .hero-photo-frame img{position:absolute;width:278.71%;height:auto;max-width:none;left:-178.71%;top:-13.23%}
+    .hero-photo figcaption{margin-top:.55rem;color:var(--muted);font-size:.85rem}
     .role{font-size:clamp(1rem,2vw,1.3rem);font-weight:650;margin-top:.6rem}
     .intro{max-width:62ch;margin:1.35rem 0 1.1rem;color:var(--muted)}
-    .feature{background:#133b40;color:#f7fffd;border-radius:15px;padding:1.8rem;box-shadow:0 10px 26px #133b4017}
-    .feature .eyebrow{color:#b0ddd2}
-    .feature h2{font-size:clamp(1.8rem,4vw,2.65rem);margin:.4rem 0 .8rem}
-    .feature p{color:#e0eeeb}
-    .button{display:inline-block;margin-top:1.15rem;padding:.45rem .9rem;border-radius:6px;background:#d4eee8;color:#173b39;text-decoration:none;font-weight:700}
-    .button:hover{text-decoration:underline}
     .section{border-top:1px solid var(--line);padding-block:clamp(2.2rem,5vw,3.8rem);scroll-margin-top:1rem}
     .section-head{margin-bottom:1.3rem}
     .section-head p{margin-top:.65rem;color:var(--muted)}
@@ -58,8 +57,8 @@
     .under{margin-top:1.2rem}
     footer{border-top:1px solid var(--line);padding:1.7rem 0;background:var(--white);color:var(--muted)}
     footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-    @media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{align-items:start}.wrap{width:calc(100% - 2rem)}}
-    @media(max-width:480px){.papers li,.teaching{grid-template-columns:1fr}.papers li{gap:.35rem}.feature{padding:1.3rem}}
+    @media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{align-items:start}.hero-photo{justify-self:start}.wrap{width:calc(100% - 2rem)}}
+    @media(max-width:480px){.papers li,.teaching{grid-template-columns:1fr}.papers li{gap:.35rem}}
   </style>
 </head>
 <body>
@@ -85,12 +84,12 @@
           <a href="https://www.linkedin.com/in/afshin-fouladi/">LinkedIn</a>
         </div>
       </div>
-      <aside class="feature" aria-labelledby="featured">
-        <p class="eyebrow">Featured research tool</p>
-        <h2 id="featured">SIAVASH–FARHAD</h2>
-        <p>A browser-based WebGIS for exploring flood depth, hazard and risk, including scenarios where changes to levees or embankments could alter flood pathways.</p>
-        <a class="button" href="https://afshinfs.github.io/siavash-farhad/">Launch WebGIS <span aria-hidden="true">↗</span></a>
-      </aside>
+      <figure class="hero-photo">
+        <div class="hero-photo-frame">
+          <img src="assets/afshin-fouladi-fma-2023.webp" width="1728" height="1152" alt="Afshin Fouladi speaking at a lectern">
+        </div>
+        <figcaption>Presenting at the 2023 Floodplain Management Australia National Conference.</figcaption>
+      </figure>
     </section>
 
     <section class="section" id="research" aria-labelledby="research-title">
