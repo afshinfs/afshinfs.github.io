@@ -49,6 +49,9 @@
     .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
     .card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:1.25rem}
     .card a{display:inline-block;margin-top:.6rem}
+    .project-group + .project-group{margin-top:1.5rem}
+    .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.75rem}
+    .project-group h4{font-size:1.12rem;line-height:1.4;margin:0}
     .experience-meta,.experience-detail{margin-top:.45rem;color:var(--muted)}
     .teaching{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
     .teaching ul{margin:.55rem 0 0;padding-left:1.2rem;color:var(--muted)}
@@ -65,7 +68,7 @@
     <div class="wrap nav">
       <a class="brand" href="#about">Afshin Fouladi</a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#research">Research Interests</a><a href="#publications">Publications</a><a href="#projects">Projects &amp; Tools</a><a href="#qualifications">Academic Qualifications</a><a href="#academic-experience">Academic Experience</a><a href="#teaching">Teaching Experience</a>
+        <a href="#about">About</a><a href="#research">Research Interests</a><a href="#qualifications">Academic Qualifications</a><a href="#academic-experience">Academic Experience</a><a href="#teaching">Teaching Experience</a><a href="#projects">Projects &amp; Tools</a><a href="#publications">Publications</a>
       </nav>
     </div>
   </header>
@@ -88,21 +91,6 @@
         <p>A browser-based WebGIS for exploring flood depth, hazard and risk, including scenarios where changes to levees or embankments could alter flood pathways.</p>
         <a class="button" href="https://afshinfs.github.io/siavash-farhad/">Launch WebGIS <span aria-hidden="true">↗</span></a>
       </aside>
-    </section>
-
-    <section class="section" id="publications" aria-labelledby="publications-title">
-      <div class="section-head">
-        <h2 id="publications-title">Selected publications</h2>
-        <p>I publish as Afshin Fouladi Semnan.</p>
-      </div>
-      <ul class="papers">
-        <li><div><h3>SIAVASH: A solver-free, cloud-native EO–ML framework for weak-line screening and flood hazard mapping in data-scarce regions</h3><p>Results in Engineering · 2026</p></div><a class="paper-link" href="https://doi.org/10.1016/j.rineng.2026.113357" aria-label="Read the SIAVASH paper">Read paper ↗</a></li>
-        <li><div><h3>Behavioural and contextual correlates of reported or committed uptake of dry flood-proofing and flood barriers</h3><p>Journal of Environmental Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1016/j.jenvman.2026.131274" aria-label="Read the dry flood-proofing and flood barriers paper">Read paper ↗</a></li>
-        <li><div><h3>Empirical Stage-Damage Functions for SME Content Losses in Australian Flood Vulnerability Assessment</h3><p>Natural Hazards Review · 2026 online publication</p></div><a class="paper-link" href="https://doi.org/10.1061/NHREFO.NHENG-3009" aria-label="Read the SME stage–damage paper">Read paper ↗</a></li>
-        <li><div><h3>Mapping Flood Exposure and Consequences in Caravan and Mobile-Home Parks: A Scoping and Bibliometric Review</h3><p>Journal of Flood Risk Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1111/jfr3.70273" aria-label="Read the caravan and mobile-home parks paper">Read paper ↗</a></li>
-        <li><div><h3>Fully Automated Risk and Hazard Assessment for Decision-support (FARHAD)</h3><p>Water Resources Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1007/s11269-026-04786-x" aria-label="Read the FARHAD paper">Read paper ↗</a></li>
-      </ul>
-      <p class="under"><a href="publications/">All publications</a> · <a href="https://orcid.org/0000-0002-3248-0462">More publications on ORCID</a> · <a href="https://scholar.google.com/scholar?q=%22Afshin+Fouladi+Semnan%22">Find publications on Google Scholar</a></p>
     </section>
 
     <section class="section" id="research" aria-labelledby="research-title">
@@ -132,15 +120,6 @@
           <h3>River hydraulics and sediment transport</h3>
           <p>Investigating knickpoint migration, channel-bed change and stabilisation methods.</p>
         </article>
-      </div>
-    </section>
-
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <h2 class="section-head" id="projects-title">Projects &amp; tools</h2>
-      <div class="grid">
-        <article class="card"><h3>SIAVASH–FARHAD WebGIS</h3><p>Interactive flood hazard and risk mapping based on the SIAVASH and FARHAD research frameworks.</p><a href="https://afshinfs.github.io/siavash-farhad/">Open WebGIS</a></article>
-        <article class="card"><h3>Northern Rivers business flood impacts</h3><p>Post-flood field surveys on business damage and recovery following the 2022 Northern Rivers floods, in collaboration with Geoscience Australia.</p><a href="https://doi.org/10.1061/NHREFO.NHENG-3009">Read the stage–damage study</a></article>
-        <article class="card"><h3>Understanding Intangible Impacts of Floods</h3><p>Natural Hazards Research Australia research on the effects of flooding on residents’ health, wellbeing and social connections.</p></article>
       </div>
     </section>
 
@@ -211,6 +190,67 @@
           <p class="experience-detail">Delivered tutorials, helped develop learning resources, marked assignments and group projects, and provided individual and small-group support.</p>
         </article>
       </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 class="section-head" id="projects-title">Projects &amp; Tools</h2>
+      <div class="project-group">
+        <h3>Research Projects</h3>
+        <div class="grid project-grid">
+          <article class="card">
+            <h4>Understanding Intangible Flood Costs and Impacts</h4>
+            <p>Natural Hazards Research Australia · 2025–2028</p>
+            <p>RMIT research on the social and health effects of flooding, post-flood clean-up costs and damage to caravan parks.</p>
+            <a href="https://naturalhazards.com.au/research/research-projects/understanding-intangible-flood-costs-and-impacts">View the NHRA project</a>
+          </article>
+          <article class="card">
+            <h4>Numerical Flood Modelling with a Focus on Enhancing Predictive Accuracy</h4>
+            <p>ISTI Connect · 2024–2026</p>
+            <p>Postdoctoral research at K. N. Toosi University of Technology that developed the SIAVASH and FARHAD frameworks for flood hazard and risk mapping.</p>
+          </article>
+          <article class="card">
+            <h4>Impacts of the 2022 Northern Rivers Floods on Businesses, NSW</h4>
+            <p>Geoscience Australia · 2023–2024</p>
+            <p>Post-flood surveys of business damage and recovery across the Northern Rivers informed stage–damage functions for business contents.</p>
+            <a href="https://doi.org/10.1061/NHREFO.NHENG-3009">Read the stage–damage study</a>
+          </article>
+          <article class="card">
+            <h4>Flood Impacts in Tweed Shire, NSW</h4>
+            <p>Geoscience Australia · 2022–2023</p>
+            <p>Post-flood field surveys of impacts on buildings and businesses, conducted with Geoscience Australia, RMIT University and Tweed Shire Council.</p>
+            <a href="https://pid.geoscience.gov.au/dataset/ga/146923">View the Geoscience Australia survey resource</a>
+          </article>
+        </div>
+      </div>
+      <div class="project-group">
+        <h3>Tools</h3>
+        <div class="grid project-grid">
+          <article class="card">
+            <h4>SIAVASH–FARHAD WebGIS</h4>
+            <p>Explore flood depth, hazard and risk in the browser, including scenarios where changes to levees or embankments could alter flood pathways.</p>
+            <a href="https://afshinfs.github.io/siavash-farhad/">Open WebGIS</a>
+          </article>
+          <article class="card">
+            <h4>SIAVASH–FARHAD QGIS plugin</h4>
+            <p>A companion plugin developed to bring flood hazard and risk mapping into QGIS workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="section-head">
+        <h2 id="publications-title">Selected publications</h2>
+        <p>I publish as Afshin Fouladi Semnan.</p>
+      </div>
+      <ul class="papers">
+        <li><div><h3>SIAVASH: A solver-free, cloud-native EO–ML framework for weak-line screening and flood hazard mapping in data-scarce regions</h3><p>Results in Engineering · 2026</p></div><a class="paper-link" href="https://doi.org/10.1016/j.rineng.2026.113357" aria-label="Read the SIAVASH paper">Read paper ↗</a></li>
+        <li><div><h3>Behavioural and contextual correlates of reported or committed uptake of dry flood-proofing and flood barriers</h3><p>Journal of Environmental Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1016/j.jenvman.2026.131274" aria-label="Read the dry flood-proofing and flood barriers paper">Read paper ↗</a></li>
+        <li><div><h3>Empirical Stage-Damage Functions for SME Content Losses in Australian Flood Vulnerability Assessment</h3><p>Natural Hazards Review · 2026 online publication</p></div><a class="paper-link" href="https://doi.org/10.1061/NHREFO.NHENG-3009" aria-label="Read the SME stage–damage paper">Read paper ↗</a></li>
+        <li><div><h3>Mapping Flood Exposure and Consequences in Caravan and Mobile-Home Parks: A Scoping and Bibliometric Review</h3><p>Journal of Flood Risk Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1111/jfr3.70273" aria-label="Read the caravan and mobile-home parks paper">Read paper ↗</a></li>
+        <li><div><h3>Fully Automated Risk and Hazard Assessment for Decision-support (FARHAD)</h3><p>Water Resources Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1007/s11269-026-04786-x" aria-label="Read the FARHAD paper">Read paper ↗</a></li>
+      </ul>
+      <p class="under"><a href="publications/">All publications</a> · <a href="https://orcid.org/0000-0002-3248-0462">More publications on ORCID</a> · <a href="https://scholar.google.com/scholar?q=%22Afshin+Fouladi+Semnan%22">Find publications on Google Scholar</a></p>
     </section>
   </main>
   <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><a href="https://github.com/afshinfs">GitHub</a></div></footer>
