@@ -8,6 +8,8 @@ import re
 from urllib.parse import quote, urlsplit
 from urllib.request import Request, urlopen
 
+from translate_profile import build_persian_pages
+
 ORCID_ID = "0000-0002-3248-0462"
 ORCID_PROFILE = f"https://orcid.org/{ORCID_ID}"
 WORKS_URL = f"https://pub.orcid.org/v3.0/{ORCID_ID}/works"
@@ -114,6 +116,8 @@ def main():
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Publications by Afshin Fouladi Semnan, from the public ORCID record.">
   <link rel="canonical" href="https://afshinfs.github.io/publications/">
+  <link rel="alternate" hreflang="en" href="https://afshinfs.github.io/publications/">
+  <link rel="alternate" hreflang="fa" href="https://afshinfs.github.io/fa/publications/">
   <title>All publications | Afshin Fouladi</title>
   <style>{theme}
     .publication-list h1{{font-size:clamp(2.5rem,6vw,4rem);letter-spacing:-.045em}}
@@ -125,7 +129,7 @@ def main():
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="../">Afshin Fouladi</a>
-      <nav aria-label="Main navigation"><a href="../#publications">Selected publications</a></nav>
+      <nav aria-label="Main navigation"><a href="../#publications">Selected publications</a><a class="language-switch" href="../fa/publications/" lang="fa" hreflang="fa">فارسی</a></nav>
     </div>
   </header>
   <main class="wrap publication-list" id="main">
@@ -146,6 +150,7 @@ def main():
     output = args.site_dir / "publications" / "index.html"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(html, encoding="utf-8")
+    build_persian_pages(args.site_dir)
 
 
 if __name__ == "__main__":
