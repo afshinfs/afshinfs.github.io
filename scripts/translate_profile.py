@@ -8,10 +8,10 @@ FA = {
     "About": "درباره من",
     "Afshin Fouladi": "افشین فولادی",
     "Afshin Fouladi | Flood Risk and Disaster Resilience": "افشین فولادی | ریسک سیلاب و تاب‌آوری در برابر سوانح",
-    "Afshin Fouladi, Senior Research Fellow at RMIT University. Research on flood risk, water resources engineering and disaster resilience.": "افشین فولادی، پژوهشگر ارشد دانشگاه آر‌ام‌آی‌تی، در زمینه ریسک سیلاب، مهندسی منابع آب و تاب‌آوری در برابر سوانح پژوهش می‌کند.",
-    "Senior Research Fellow · RMIT University": "پژوهشگر ارشد · دانشگاه آر‌ام‌آی‌تی",
+    "Afshin Fouladi, Senior Research Fellow at RMIT University. Research on flood risk, water resources engineering and disaster resilience.": "افشین فولادی، پژوهشگر ارشد دانشگاه RMIT، در زمینه ریسک سیلاب، مهندسی منابع آب و تاب‌آوری در برابر سوانح پژوهش می‌کند.",
+    "Senior Research Fellow · RMIT University": "پژوهشگر ارشد · دانشگاه RMIT",
     "I study how floods affect communities, businesses and infrastructure. My work combines hydrological and hydraulic modelling, geospatial analysis, machine learning and post-disaster field surveys to support flood risk assessment, mitigation and adaptation. I hold a PhD and an MSc in Civil Engineering and have over ten years of combined industry and academic experience.": "پژوهش من درباره تأثیر سیلاب بر جوامع، کسب‌وکارها و زیرساخت‌هاست. برای ارزیابی ریسک سیلاب، کاهش خسارت و سازگاری با آن، مدل‌سازی هیدرولوژیکی و هیدرولیکی، تحلیل مکانی، یادگیری ماشین و پیمایش‌های میدانی پس از سانحه را با هم به کار می‌گیرم. دکتری و کارشناسی ارشد مهندسی عمران دارم و بیش از ده سال در صنعت و دانشگاه فعالیت کرده‌ام.",
-    "RMIT Research Repository": "مخزن پژوهشی دانشگاه آر‌ام‌آی‌تی",
+    "RMIT Research Repository": "مخزن پژوهشی دانشگاه RMIT",
     "LinkedIn": "لینکدین",
     "Google Scholar": "گوگل اسکالر",
     "Afshin Fouladi speaking at a lectern": "افشین فولادی در حال سخنرانی پشت تریبون",
@@ -35,7 +35,7 @@ FA = {
     "Academic Qualifications": "مدارک تحصیلی",
     "PhD in Civil Engineering": "دکتری مهندسی عمران",
     "Water Engineering & Hydraulic Structures": "مهندسی آب و سازه‌های هیدرولیکی",
-    "RMIT University, Melbourne, Australia · 2019–2023": "دانشگاه آر‌ام‌آی‌تی، ملبورن، استرالیا · ۲۰۱۹ تا ۲۰۲۳",
+    "RMIT University, Melbourne, Australia · 2019–2023": "دانشگاه RMIT، ملبورن، استرالیا · ۲۰۱۹ تا ۲۰۲۳",
     "Research topic: Cost-Effective Flood Mitigation Strategies: Implementation Requirements": "موضوع پژوهش: راهبردهای مقرون‌به‌صرفه کاهش خسارت سیلاب و الزامات اجرای آن‌ها",
     "MSc in Civil Engineering": "کارشناسی ارشد مهندسی عمران",
     "Water Engineering": "مهندسی آب",
@@ -45,17 +45,17 @@ FA = {
     "Islamic Azad University, Mashhad Branch, Iran · 2006–2010": "دانشگاه آزاد اسلامی، واحد مشهد، ایران · ۲۰۰۶ تا ۲۰۱۰",
     "Academic Experience": "سوابق دانشگاهی",
     "Research Fellow": "پژوهشگر",
-    "RMIT University, Melbourne, Australia · Jul 2025–present": "دانشگاه آر‌ام‌آی‌تی، ملبورن، استرالیا · از ژوئیهٔ ۲۰۲۵ تاکنون",
+    "RMIT University, Melbourne, Australia · Jul 2025–present": "دانشگاه RMIT، ملبورن، استرالیا · از ژوئیهٔ ۲۰۲۵ تاکنون",
     "Co-investigator on a Natural Hazards Research Australia project on intangible flood impacts. Leads field surveys and stakeholder interviews, models flood damage to caravan parks, and develops methods to assess flood clean-up costs.": "همکار پژوهشی در طرح مرکز پژوهش مخاطرات طبیعی استرالیا درباره آثار ناملموس سیلاب. مسئول پیمایش‌های میدانی و مصاحبه با ذی‌نفعان، مدل‌سازی خسارت سیلاب به پارک‌های کاروان و توسعه روش‌های ارزیابی هزینه‌های پاک‌سازی پس از سیلاب.",
     "Postdoctoral Researcher": "پژوهشگر پسادکتری",
     "K. N. Toosi University of Technology, Tehran, Iran · Oct 2024–Mar 2026": "دانشگاه صنعتی خواجه نصیرالدین طوسی، تهران، ایران · اکتبر ۲۰۲۴ تا مارس ۲۰۲۶",
     "Chief investigator on a flood modelling project funded by ISTI Connect. Developed the SIAVASH and FARHAD flood mapping frameworks and integrated them into a WebGIS platform and a QGIS plugin.": "پژوهشگر اصلی طرح مدل‌سازی سیلاب با حمایت برنامه کانکت. چارچوب‌های سیاوش و فرهاد را برای تهیه نقشه‌های سیلاب توسعه داد و آن‌ها را در یک سامانه وب‌جی‌آی‌اس و یک افزونهٔ QGIS پیاده‌سازی کرد.",
     "Research Assistant": "دستیار پژوهشی",
-    "RMIT University, Melbourne, Australia · Jan 2022–Dec 2023": "دانشگاه آر‌ام‌آی‌تی، ملبورن، استرالیا · ژانویهٔ ۲۰۲۲ تا دسامبر ۲۰۲۳",
+    "RMIT University, Melbourne, Australia · Jan 2022–Dec 2023": "دانشگاه RMIT، ملبورن، استرالیا · ژانویهٔ ۲۰۲۲ تا دسامبر ۲۰۲۳",
     "Co-investigator on Geoscience Australia projects on flood impacts in the Northern Rivers and Tweed Shire. Contributed to a survey of 223 businesses across 14 towns and helped develop stage–damage functions for business contents.": "همکار پژوهشی در طرح‌های سازمان زمین‌شناسی استرالیا درباره آثار سیلاب در نورثرن ریورز و تویید شایر. در پیمایش ۲۲۳ کسب‌وکار در ۱۴ شهر و توسعه توابع عمق–خسارت برای اثاثیه، تجهیزات و موجودی کسب‌وکارها مشارکت داشت.",
     "Teaching Experience": "سوابق تدریس",
     "Sessional Lecturer": "مدرس حق‌التدریس",
-    "RMIT University, Melbourne, Australia · Jan 2021–present": "دانشگاه آر‌ام‌آی‌تی، ملبورن، استرالیا · از ژانویهٔ ۲۰۲۱ تاکنون",
+    "RMIT University, Melbourne, Australia · Jan 2021–present": "دانشگاه RMIT، ملبورن، استرالیا · از ژانویهٔ ۲۰۲۱ تاکنون",
     "Structural Refurbishment & Retrofitting (CIVE1224) · 2025–present": "بازسازی و مقاوم‌سازی سازه‌ها (CIVE1224) · از ۲۰۲۵ تاکنون",
     "Construction Management (CIVE1149) · 2023–present": "مدیریت ساخت (CIVE1149) · از ۲۰۲۳ تاکنون",
     "Complex Structural Analysis (CIVE1143) · 2021–2023": "تحلیل سازه‌های پیچیده (CIVE1143) · ۲۰۲۱ تا ۲۰۲۳",
@@ -70,7 +70,7 @@ FA = {
     "Research Projects": "طرح‌های پژوهشی",
     "Understanding Intangible Flood Costs and Impacts": "شناخت هزینه‌ها و آثار ناملموس سیلاب",
     "Natural Hazards Research Australia · 2025–2028": "مرکز پژوهش مخاطرات طبیعی استرالیا · ۲۰۲۵ تا ۲۰۲۸",
-    "RMIT research on the social and health effects of flooding, post-flood clean-up costs and damage to caravan parks.": "پژوهش دانشگاه آر‌ام‌آی‌تی درباره پیامدهای اجتماعی و سلامت سیلاب، هزینه‌های پاک‌سازی و خسارت به پارک‌های کاروان.",
+    "RMIT research on the social and health effects of flooding, post-flood clean-up costs and damage to caravan parks.": "پژوهش دانشگاه RMIT درباره پیامدهای اجتماعی و سلامت سیلاب، هزینه‌های پاک‌سازی و خسارت به پارک‌های کاروان.",
     "View the NHRA project": "مشاهده طرح در وب‌سایت مرکز پژوهش مخاطرات طبیعی استرالیا",
     "Numerical Flood Modelling with a Focus on Enhancing Predictive Accuracy": "مدل‌سازی عددی سیلاب با تمرکز بر افزایش دقت پیش‌بینی",
     "ISTI Connect · 2024–2026": "برنامه کانکت · ۲۰۲۴ تا ۲۰۲۶",
@@ -82,7 +82,7 @@ FA = {
     "Read the stage–damage study": "مطالعه مقاله توابع عمق–خسارت",
     "Flood Impacts in Tweed Shire, NSW": "آثار سیلاب در تویید شایر، نیو ساوت ولز",
     "Geoscience Australia · 2022–2023": "سازمان زمین‌شناسی استرالیا · ۲۰۲۲ تا ۲۰۲۳",
-    "Post-flood field surveys of impacts on buildings and businesses, conducted with Geoscience Australia, RMIT University and Tweed Shire Council.": "بررسی میدانی آثار سیلاب بر ساختمان‌ها و کسب‌وکارها با همکاری سازمان زمین‌شناسی استرالیا، دانشگاه آر‌ام‌آی‌تی و شورای تویید شایر.",
+    "Post-flood field surveys of impacts on buildings and businesses, conducted with Geoscience Australia, RMIT University and Tweed Shire Council.": "بررسی میدانی آثار سیلاب بر ساختمان‌ها و کسب‌وکارها با همکاری سازمان زمین‌شناسی استرالیا، دانشگاه RMIT و شورای تویید شایر.",
     "View the Geoscience Australia survey resource": "مشاهده اطلاعات پیمایش در وب‌سایت سازمان زمین‌شناسی استرالیا",
     "Tools": "ابزارها",
     "SIAVASH–FARHAD WebGIS": "سامانه وب‌جی‌آی‌اس سیاوش و فرهاد",
@@ -133,8 +133,12 @@ class PersianPage(HTMLParser):
             self.in_papers = True
         if self.in_papers and tag in {"h2", "h3", "p"}:
             self.in_bibliography = True
-        if (self.in_papers and tag == "div") or attrs.get("href", "").startswith("mailto:"):
+        if self.in_papers and tag in {"h2", "h3"}:
+            attrs.pop("dir", None)
+        if (self.in_papers and tag == "li") or attrs.get("href", "").startswith("mailto:"):
             attrs["dir"] = "auto"
+        if self.in_papers and "paper-link" in classes:
+            attrs["dir"] = "rtl"
         for name in ("alt", "aria-label"):
             if name in attrs:
                 if self.in_papers and name == "aria-label" and "paper-link" in classes:
