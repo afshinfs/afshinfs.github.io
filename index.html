@@ -50,8 +50,9 @@
     .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
     .card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:1.25rem}
     .card a{display:inline-block;margin-top:.6rem}
-    .card a.icon-link,.contact-links .icon-link{display:inline-flex;align-items:center;gap:.4rem}
+    .card a.icon-link,.contact-links .icon-link,.under .icon-link{display:inline-flex;align-items:center;gap:.4rem}
     .icon-link img{object-fit:contain;flex:none}
+    .under .icon-link{vertical-align:middle}
     .contact-links{margin-top:.65rem}
     .email-icon{display:inline-grid;place-items:center;width:20px;height:20px;flex:none;text-decoration:none}
     .project-group + .project-group{margin-top:1.5rem}
@@ -232,7 +233,7 @@
             <h4>Flood Impacts in Tweed Shire, NSW</h4>
             <p>Geoscience Australia · 2022–2023</p>
             <p>Post-flood field surveys of impacts on buildings and businesses, conducted with Geoscience Australia, RMIT University and Tweed Shire Council.</p>
-            <a class="icon-link" href="https://pid.geoscience.gov.au/dataset/ga/146923"><img src="/assets/geoscience-mark.png" alt="" width="20" height="20">View the Geoscience Australia survey resource</a>
+            <a class="icon-link" href="https://pid.geoscience.gov.au/dataset/ga/146923"><img src="/assets/geoscience-black.png" alt="" width="108" height="26">View the Geoscience Australia survey resource</a>
           </article>
         </div>
       </div>
@@ -264,7 +265,7 @@
         <li><div><h3>Mapping Flood Exposure and Consequences in Caravan and Mobile-Home Parks: A Scoping and Bibliometric Review</h3><p>Journal of Flood Risk Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1111/jfr3.70273" aria-label="Read the caravan and mobile-home parks paper">Read paper ↗</a></li>
         <li><div><h3>Fully Automated Risk and Hazard Assessment for Decision-support (FARHAD)</h3><p>Water Resources Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1007/s11269-026-04786-x" aria-label="Read the FARHAD paper">Read paper ↗</a></li>
       </ul>
-      <p class="under"><a href="publications/">All publications</a> · <a href="https://orcid.org/0000-0002-3248-0462">More publications on ORCID</a> · <a href="https://scholar.google.com/citations?hl=en&amp;user=uJPY33cAAAAJ">View Google Scholar profile</a></p>
+      <p class="under"><a href="publications/">All publications</a> · <a class="icon-link" href="https://orcid.org/0000-0002-3248-0462"><img src="/assets/orcid-mark.png" alt="" width="16" height="16">More publications on ORCID</a> · <a class="icon-link" href="https://scholar.google.com/citations?hl=en&amp;user=uJPY33cAAAAJ"><img src="/assets/scholar-mark.png" alt="" width="16" height="16">View Google Scholar profile</a></p>
     </section>
 
     <section class="section" id="contact" aria-labelledby="contact-title">
@@ -281,6 +282,7 @@
   <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><div class="footer-profiles">
       <a href="https://github.com/afshinfs" aria-label="GitHub" title="GitHub"><img src="/assets/github-mark.png" alt="" width="28" height="28"></a>
       <a href="https://suno.com/@afshinf" aria-label="Suno" title="Suno"><img src="/assets/suno-mark.png" alt="" width="28" height="28"></a>
+      <a href="https://www.linkedin.com/in/afshin-fouladi/" aria-label="LinkedIn" title="LinkedIn"><img src="/assets/linkedin-mark.png" alt="" width="28" height="28"></a>
     </div></div></footer>
 </body>
 </html>

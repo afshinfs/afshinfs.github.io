@@ -146,6 +146,7 @@ def main():
   <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><div class="footer-profiles">
       <a href="https://github.com/afshinfs" aria-label="GitHub" title="GitHub"><img src="/assets/github-mark.png" alt="" width="28" height="28"></a>
       <a href="https://suno.com/@afshinf" aria-label="Suno" title="Suno"><img src="/assets/suno-mark.png" alt="" width="28" height="28"></a>
+      <a href="https://www.linkedin.com/in/afshin-fouladi/" aria-label="LinkedIn" title="LinkedIn"><img src="/assets/linkedin-mark.png" alt="" width="28" height="28"></a>
     </div></div></footer>
 </body>
 </html>
