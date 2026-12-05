@@ -77,6 +77,7 @@ FA = {
     "ISTI Connect · 2024–2026": "برنامه کانکت · ۲۰۲۴ تا ۲۰۲۶",
     "Postdoctoral research at K. N. Toosi University of Technology that developed the SIAVASH and FARHAD frameworks for flood hazard and risk mapping.": "پژوهش پسادکتری در دانشگاه صنعتی خواجه نصیرالدین طوسی که به توسعه چارچوب‌های سیاوش و فرهاد برای تهیه نقشه‌های مخاطره و ریسک سیلاب انجامید.",
     "Visit ISTI Connect": "وب‌سایت برنامه کانکت",
+    "Water Matters Lab": "آزمایشگاه مسائل آب",
     "Impacts of the 2022 Northern Rivers Floods on Businesses, NSW": "آثار سیلاب‌های سال ۲۰۲۲ بر کسب‌وکارهای نورثرن ریورز، نیو ساوت ولز",
     "Geoscience Australia · 2023–2024": "سازمان زمین‌شناسی استرالیا · ۲۰۲۳ تا ۲۰۲۴",
     "Post-flood surveys of business damage and recovery across the Northern Rivers informed stage–damage functions for business contents.": "پیمایش خسارت و روند بازیابی کسب‌وکارهای نورثرن ریورز پس از سیلاب، مبنای توسعه توابع عمق–خسارت برای اثاثیه، تجهیزات و موجودی آن‌ها بود.",
