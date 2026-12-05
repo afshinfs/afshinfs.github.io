@@ -121,6 +121,7 @@ def main():
   <title>All publications | Afshin Fouladi</title>
   <style>{theme}
     .publication-list h1{{font-size:clamp(2.5rem,6vw,4rem);letter-spacing:-.045em}}
+    .orcid-profile-mark{{vertical-align:-.15em;margin-inline-end:.3em}}
     .publication-list .papers h2{{font:700 1.12rem/1.4 system-ui,sans-serif;letter-spacing:normal}}
   </style>
 </head>
@@ -136,7 +137,7 @@ def main():
     <section class="section" aria-labelledby="title">
       <div class="section-head">
         <h1 id="title">All publications</h1>
-        <p>Publications listed on <a href="{ORCID_PROFILE}">Afshin Fouladi Semnan’s ORCID profile</a>.</p>
+        <p>Publications listed on <a href="{ORCID_PROFILE}"><img class="orcid-profile-mark" src="/assets/orcid-mark.png" alt="" width="16" height="16">Afshin Fouladi Semnan’s ORCID profile</a>.</p>
       </div>
       <ul class="papers" role="list">
 {rows}
