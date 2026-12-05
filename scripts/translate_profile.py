@@ -14,6 +14,7 @@ FA = {
     "RMIT Repository": "مخزن پژوهشی RMIT",
     "LinkedIn": "لینکدین",
     "Google Scholar": "گوگل اسکالر",
+    "ResearchGate": "ریسرچ‌گیت",
     "Afshin Fouladi speaking at a lectern": "افشین فولادی در حال سخنرانی پشت تریبون",
     "Presenting at the 2023 Floodplain Management Australia National Conference.": "ارائه در همایش ملی سال ۲۰۲۳ انجمن مدیریت سیلاب‌دشت استرالیا (FMA).",
     "Skip to content": "رفتن به محتوای اصلی",
