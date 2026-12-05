@@ -143,7 +143,7 @@ def main():
       </ul>
     </section>
   </main>
-  <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><a href="https://github.com/afshinfs">GitHub</a></div></footer>
+  <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><div class="links"><a href="https://github.com/afshinfs">GitHub</a><a href="https://suno.com/@afshinf">Suno</a></div></div></footer>
 </body>
 </html>
 """
