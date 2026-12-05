@@ -57,7 +57,10 @@
     .teaching ul{margin:.55rem 0 0;padding-left:1.2rem;color:var(--muted)}
     .under{margin-top:1.2rem}
     footer{border-top:1px solid var(--line);padding:1.7rem 0;background:var(--white);color:var(--muted)}
-    footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+    .footer-profiles{display:flex;gap:.35rem}
+    .footer-profiles a{display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:6px}
+    .footer-profiles a:hover{background:var(--paper)}
     html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}
     html[dir="rtl"] :is(h1,h2){font-family:inherit;letter-spacing:normal;line-height:1.35}
     html[dir="rtl"] .teaching ul{padding-left:0;padding-inline-start:1.2rem}
@@ -266,6 +269,9 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><div class="links"><a href="https://github.com/afshinfs">GitHub</a><a href="https://suno.com/@afshinf">Suno</a></div></div></footer>
+  <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><div class="footer-profiles">
+      <a href="https://github.com/afshinfs" aria-label="GitHub" title="GitHub"><img src="/assets/github-mark.png" alt="" width="28" height="28"></a>
+      <a href="https://suno.com/@afshinf" aria-label="Suno" title="Suno"><img src="/assets/suno-mark.png" alt="" width="28" height="28"></a>
+    </div></div></footer>
 </body>
 </html>
