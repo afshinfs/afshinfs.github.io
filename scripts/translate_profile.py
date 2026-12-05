@@ -16,7 +16,7 @@ FA = {
     "Google Scholar": "گوگل اسکالر",
     "ResearchGate": "ریسرچ‌گیت",
     "Afshin Fouladi speaking at a lectern": "افشین فولادی در حال سخنرانی پشت تریبون",
-    "Presenting at the 2023 Floodplain Management Australia National Conference.": "ارائه در همایش ملی سال ۲۰۲۳ انجمن مدیریت سیلاب‌دشت استرالیا (FMA).",
+    "Presenting at the 2023 Floodplain Management Australia National Conference in Sydney.": "ارائه در همایش ملی سال ۲۰۲۳ انجمن مدیریت سیلاب‌دشت استرالیا (FMA) در سیدنی.",
     "Skip to content": "رفتن به محتوای اصلی",
     "Main navigation": "ناوبری اصلی",
     "فارسی": "English",
