@@ -11,7 +11,7 @@ FA = {
     "Afshin Fouladi, Senior Research Fellow at RMIT University. Research on flood risk, water resources engineering and disaster resilience.": "افشین فولادی، پژوهشگر ارشد دانشگاه RMIT، در زمینه ریسک سیلاب، مهندسی منابع آب و تاب‌آوری در برابر سوانح پژوهش می‌کند.",
     "Senior Research Fellow · RMIT University": "پژوهشگر ارشد · دانشگاه RMIT",
     "I study how floods affect communities, businesses and infrastructure. My work combines hydrological and hydraulic modelling, geospatial analysis, machine learning and post-disaster field surveys to support flood risk assessment, mitigation and adaptation. I hold a PhD and an MSc in Civil Engineering and have over ten years of combined industry and academic experience.": "پژوهش من درباره تأثیر سیلاب بر جوامع، کسب‌وکارها و زیرساخت‌هاست. برای ارزیابی ریسک سیلاب، کاهش خسارت و سازگاری با آن، مدل‌سازی هیدرولوژیکی و هیدرولیکی، تحلیل مکانی، یادگیری ماشین و پیمایش‌های میدانی پس از سانحه را با هم به کار می‌گیرم. دکتری و کارشناسی ارشد مهندسی عمران دارم و بیش از ده سال در صنعت و دانشگاه فعالیت کرده‌ام.",
-    "RMIT Research Repository": "مخزن پژوهشی دانشگاه RMIT",
+    "RMIT Repository": "مخزن پژوهشی RMIT",
     "LinkedIn": "لینکدین",
     "Google Scholar": "گوگل اسکالر",
     "Afshin Fouladi speaking at a lectern": "افشین فولادی در حال سخنرانی پشت تریبون",
