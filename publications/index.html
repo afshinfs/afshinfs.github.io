@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Publications by Afshin Fouladi Semnan, from the public ORCID record.">
   <link rel="canonical" href="https://afshinfs.github.io/publications/">
+  <link rel="alternate" hreflang="en" href="https://afshinfs.github.io/publications/">
+  <link rel="alternate" hreflang="fa" href="https://afshinfs.github.io/fa/publications/">
   <title>All publications | Afshin Fouladi</title>
   <style>
     :root{color-scheme:light;--ink:#14262c;--muted:#475c62;--accent:#00625b;--line:#cbd9d7;--paper:#f7faf8;--white:#fff}
@@ -25,19 +27,18 @@
     nav,.links{display:flex;gap:.55rem 1.3rem;flex-wrap:wrap}
     nav a{font-size:.9rem;text-decoration:none;color:var(--ink)}
     nav a:hover{text-decoration:underline}
+    .language-switch{font-weight:750}
     .skip{position:absolute;left:1rem;top:1rem;background:white;padding:.45rem;transform:translateY(-200%)}
     .skip:focus{transform:none}
     .hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(245px,1fr);gap:clamp(1.75rem,6vw,5.5rem);align-items:center;padding-block:clamp(3rem,8vw,6.75rem)}
-    .eyebrow{color:var(--accent);font-size:.77rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
-    .hero .eyebrow{margin-bottom:1rem}
+    .hero-photo{margin:0;width:min(100%,370px);justify-self:end}
+    .hero-photo-frame{position:relative;overflow:hidden;aspect-ratio:1;border:1px solid var(--line);border-radius:15px}
+    /* Frame the speaker using a 620 × 620 crop from the original conference photograph. */
+    .hero-photo-frame img{position:absolute;width:278.71%;height:auto;max-width:none;left:-178.71%;top:-13.23%}
+    .hero-photo figcaption{margin-top:.55rem;color:var(--muted);font-size:.85rem}
     .role{font-size:clamp(1rem,2vw,1.3rem);font-weight:650;margin-top:.6rem}
     .intro{max-width:62ch;margin:1.35rem 0 1.1rem;color:var(--muted)}
-    .feature{background:#133b40;color:#f7fffd;border-radius:15px;padding:1.8rem;box-shadow:0 10px 26px #133b4017}
-    .feature .eyebrow{color:#b0ddd2}
-    .feature h2{font-size:clamp(1.8rem,4vw,2.65rem);margin:.4rem 0 .8rem}
-    .feature p{color:#e0eeeb}
-    .button{display:inline-block;margin-top:1.15rem;padding:.45rem .9rem;border-radius:6px;background:#d4eee8;color:#173b39;text-decoration:none;font-weight:700}
-    .button:hover{text-decoration:underline}
+    .hero .links a{display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
     .section{border-top:1px solid var(--line);padding-block:clamp(2.2rem,5vw,3.8rem);scroll-margin-top:1rem}
     .section-head{margin-bottom:1.3rem}
     .section-head p{margin-top:.65rem;color:var(--muted)}
@@ -49,15 +50,35 @@
     .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
     .card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:1.25rem}
     .card a{display:inline-block;margin-top:.6rem}
+    .card a.icon-link,.contact-links .icon-link,.under .icon-link{display:inline-flex;align-items:center;gap:.4rem}
+    .icon-link img{object-fit:contain;flex:none}
+    .under .icon-link{vertical-align:middle}
+    .contact-links{margin-top:.65rem}
+    .email-icon{display:inline-grid;place-items:center;width:20px;height:20px;flex:none;text-decoration:none}
+    .project-group + .project-group{margin-top:1.5rem}
+    .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.75rem}
+    .project-grid .card a.icon-link{max-width:100%;margin-top:.85rem;padding:.5rem .65rem;gap:.65rem;border:1px solid var(--line);border-radius:8px}
+    .project-grid .card a.icon-link:hover{background:var(--paper)}
+    .project-links{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:.65rem}
+    .project-group h4{font-size:1.12rem;line-height:1.4;margin:0}
+    .experience-meta,.experience-detail{margin-top:.45rem;color:var(--muted)}
     .teaching{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
     .teaching ul{margin:.55rem 0 0;padding-left:1.2rem;color:var(--muted)}
     .under{margin-top:1.2rem}
     footer{border-top:1px solid var(--line);padding:1.7rem 0;background:var(--white);color:var(--muted)}
-    footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-    @media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{align-items:start}.wrap{width:calc(100% - 2rem)}}
-    @media(max-width:480px){.papers li,.teaching{grid-template-columns:1fr}.papers li{gap:.35rem}.feature{padding:1.3rem}}
+    footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+    .footer-profiles{display:flex;gap:.35rem}
+    .footer-profiles a{display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:6px}
+    .footer-profiles a:hover{background:var(--paper)}
+    html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}
+    html[dir="rtl"] :is(h1,h2){font-family:inherit;letter-spacing:normal;line-height:1.35}
+    html[dir="rtl"] .teaching ul{padding-left:0;padding-inline-start:1.2rem}
+    html[dir="rtl"] .papers .paper-link{justify-self:end}
+    @media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{align-items:start}.hero-photo{justify-self:start}.wrap{width:calc(100% - 2rem)}}
+    @media(max-width:480px){.papers li,.teaching{grid-template-columns:1fr}.papers li{gap:.35rem}}
   
     .publication-list h1{font-size:clamp(2.5rem,6vw,4rem);letter-spacing:-.045em}
+    .orcid-profile-mark{vertical-align:-.15em;margin-inline-end:.3em}
     .publication-list .papers h2{font:700 1.12rem/1.4 system-ui,sans-serif;letter-spacing:normal}
   </style>
 </head>
@@ -66,14 +87,14 @@
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="../">Afshin Fouladi</a>
-      <nav aria-label="Main navigation"><a href="../#publications">Selected publications</a></nav>
+      <nav aria-label="Main navigation"><a href="../#publications">Selected publications</a><a class="language-switch" href="../fa/publications/" lang="fa" hreflang="fa">فارسی</a></nav>
     </div>
   </header>
   <main class="wrap publication-list" id="main">
     <section class="section" aria-labelledby="title">
       <div class="section-head">
         <h1 id="title">All publications</h1>
-        <p>Publications listed on <a href="https://orcid.org/0000-0002-3248-0462">Afshin Fouladi Semnan’s ORCID profile</a>.</p>
+        <p>Publications listed on <a href="https://orcid.org/0000-0002-3248-0462"><img class="orcid-profile-mark" src="/assets/orcid-mark.png" alt="" width="16" height="16">Afshin Fouladi Semnan’s ORCID profile</a>.</p>
       </div>
       <ul class="papers" role="list">
         <li><div><h2 dir="auto">Empirical Stage-Damage Functions for SME Content Losses in Australian Flood Vulnerability Assessment</h2><p>Natural Hazards Review · 2027</p></div><a class="paper-link" href="https://doi.org/10.1061/NHREFO.NHENG-3009" aria-label="Read Empirical Stage-Damage Functions for SME Content Losses in Australian Flood Vulnerability Assessment">View publication ↗</a></li>
@@ -82,18 +103,27 @@
         <li><div><h2 dir="auto">Behavioural and contextual correlates of reported or committed uptake of Dry Flood-Proofing and Flood Barriers: Evidence from two distinct cross-sectional cohorts surveyed around the 2022 Eastern Australian floods</h2><p>Journal of Environmental Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1016/j.jenvman.2026.131274" aria-label="Read Behavioural and contextual correlates of reported or committed uptake of Dry Flood-Proofing and Flood Barriers: Evidence from two distinct cross-sectional cohorts surveyed around the 2022 Eastern Australian floods">View publication ↗</a></li>
         <li><div><h2 dir="auto">Fully Automated Risk and Hazard Assessment for Decision-support (FARHAD): A Cloud-Native Machine-Learning Framework for Worst-Case Scenario Flood-Risk Mapping via Weakline Analysis</h2><p>Water Resources Management · 2026</p></div><a class="paper-link" href="https://doi.org/10.1007/s11269-026-04786-x" aria-label="Read Fully Automated Risk and Hazard Assessment for Decision-support (FARHAD): A Cloud-Native Machine-Learning Framework for Worst-Case Scenario Flood-Risk Mapping via Weakline Analysis">View publication ↗</a></li>
         <li><div><h2 dir="auto">Cloud-Native Machine-Learning Framework for Solver-Free Flood-Inundation Mapping: Application to the Aqqala, Iran</h2><p>9th IAHR Europe Congress · 2026</p></div><a class="paper-link" href="https://doi.org/10.64697/iahr.proc.europe2026.abs" aria-label="Read Cloud-Native Machine-Learning Framework for Solver-Free Flood-Inundation Mapping: Application to the Aqqala, Iran">View publication ↗</a></li>
+        <li><div><h2 dir="auto">Understanding intangible impacts of floods</h2><p>2026 Floodplain Management Australia National Conference (2026FMA) · 2026</p></div></li>
         <li><div><h2 dir="auto">Investigating the influence of information sources on flood-coping appraisal: Insights into flood mitigation behaviour</h2><p>International Journal of Disaster Risk Reduction · 2024</p></div><a class="paper-link" href="https://doi.org/10.1016/j.ijdrr.2024.104865" aria-label="Read Investigating the influence of information sources on flood-coping appraisal: Insights into flood mitigation behaviour">View publication ↗</a></li>
         <li><div><h2 dir="auto">Applying Machine Learning Techniques to Identify Key Factors Motivating Flood-Prone Residents to Implement Private Flood Mitigation Measures</h2><p>Natural Hazards Review · 2024</p></div><a class="paper-link" href="https://doi.org/10.1061/NHREFO.NHENG-1928" aria-label="Read Applying Machine Learning Techniques to Identify Key Factors Motivating Flood-Prone Residents to Implement Private Flood Mitigation Measures">View publication ↗</a></li>
         <li><div><h2 dir="auto">Identification of motivating factors to help decision-making to minimise flood risk by applying private mitigation measures</h2><p>International Journal of Disaster Risk Reduction · 2023</p></div><a class="paper-link" href="https://doi.org/10.1016/j.ijdrr.2023.104038" aria-label="Read Identification of motivating factors to help decision-making to minimise flood risk by applying private mitigation measures">View publication ↗</a></li>
         <li><div><h2 dir="auto">Cost-Effective Flood Mitigation Strategies: Implementation Requirements</h2><p>RMIT University · 2023</p></div><a class="paper-link" href="https://doi.org/10.25439/RMT.30016714" aria-label="Read Cost-Effective Flood Mitigation Strategies: Implementation Requirements">View publication ↗</a></li>
+        <li><div><h2 dir="auto">Evaluating machine learning techniques in modelling flood mitigation behaviour</h2><p>2023 Floodplain Management Australia National Conference (2023FMA) · 2023</p></div></li>
+        <li><div><h2 dir="auto">Development of Protection Motivation Theory framework to assess flood mitigation behaviour in Australia</h2><p>2021 Floodplain Management Australia National Conference (2021FMA) · 2021</p></div></li>
         <li><div><h2 dir="auto">Performance of riffle structures on the stabilization of two successive knickpoints over a sandy bed</h2><p>International Journal of Sediment Research · 2020</p></div><a class="paper-link" href="https://doi.org/10.1016/j.ijsrc.2020.02.006" aria-label="Read Performance of riffle structures on the stabilization of two successive knickpoints over a sandy bed">View publication ↗</a></li>
-        <li><div><h2 dir="auto">بررسی آزمایشگاهی عملکرد سازه‌های سنگریز در تثبیت نقاط‌شکست در کانال مستطیلی</h2><p>نشریه هیدرولیک · 2018</p></div><a class="paper-link" href="https://doi.org/10.30482/jhyd.2018.59842" aria-label="Read بررسی آزمایشگاهی عملکرد سازه‌های سنگریز در تثبیت نقاط‌شکست در کانال مستطیلی">View publication ↗</a></li>
-        <li><div><h2 dir="auto">بررسی تغییرات تراز در رودخانه‌های با بستر ماسه‌ای تحت تأثیر دو نقطه‌شکست متوالی</h2><p>نشریه هیدرولیک · 2016</p></div><a class="paper-link" href="https://doi.org/10.30482/jhyd.2016.44478" aria-label="Read بررسی تغییرات تراز در رودخانه‌های با بستر ماسه‌ای تحت تأثیر دو نقطه‌شکست متوالی">View publication ↗</a></li>
-        <li><div><h2 dir="auto">بررسی حرکت  رسوبات غیر چسبنده در کانال مستطیلی روبازبا شیب ملایم در اثر مهاجرت دو نقطه شکست متوالی</h2><p>دهمین سمینار بین المللی مهندسی رودخانه · 2016</p></div></li>
-        <li><div><h2 dir="auto">بررسی آزمایشگاهی و عددی مهاجرت دو نقطهشکست متوالی در بستر کانال مستطیلی</h2><p>نخستین کنگره ملی آبیاری و زهکشی ایران · 2015</p></div></li>
+        <li><div><h2 dir="auto">Performance of riprap structures in the stabilisation of knickpoints in a rectangular canal: An experimental study</h2><p>Journal of Hydraulics · 2018</p></div><a class="paper-link" href="https://doi.org/10.30482/jhyd.2018.59842" aria-label="Read Performance of riprap structures in the stabilisation of knickpoints in a rectangular canal: An experimental study">View publication ↗</a></li>
+        <li><div><h2 dir="auto">Studies of Bed Elevation Variations in Sand Bed Rivers Caused by Two Successive Knick Points</h2><p>Journal of Hydraulics · 2016</p></div><a class="paper-link" href="https://doi.org/10.30482/jhyd.2016.44478" aria-label="Read Studies of Bed Elevation Variations in Sand Bed Rivers Caused by Two Successive Knick Points">View publication ↗</a></li>
+        <li><div><h2 dir="auto">Evaluating sediment transport equations in numerical modelling of two successive knickpoint migration and development in the sandy bed of rectangular channels</h2><p>9th National Congress on Civil Engineering (9NCCE) · 2016</p></div><a class="paper-link" href="https://www.sid.ir/fa/VEWSSID/S_pdf/8341395h0907.pdf" aria-label="Read Evaluating sediment transport equations in numerical modelling of two successive knickpoint migration and development in the sandy bed of rectangular channels">View publication ↗</a></li>
+        <li><div><h2 dir="auto">Investigation of non-cohesive sediment development in a rectangular channel developed from knickpoint migration</h2><p>10th International River Engineering Conference (10IREC) · 2016</p></div><a class="paper-link" href="https://profdoc.um.ac.ir/paper-abstract-1054804.html" aria-label="Read Investigation of non-cohesive sediment development in a rectangular channel developed from knickpoint migration">View publication ↗</a></li>
+        <li><div><h2 dir="auto">Experimental and numerical investigation of two successive knickpoint migration in the sandy bed of channels</h2><p>1st National Congress on Iran&#x27;s Irrigation and Drainage (1NCIID) · 2015</p></div><a class="paper-link" href="https://www.sid.ir/fa/VEWSSID/S_pdf/6871394h0170.pdf" aria-label="Read Experimental and numerical investigation of two successive knickpoint migration in the sandy bed of channels">View publication ↗</a></li>
       </ul>
     </section>
   </main>
-  <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><a href="https://github.com/afshinfs">GitHub</a></div></footer>
+  <footer><div class="wrap"><span>Afshin Fouladi · Melbourne, Australia</span><div class="footer-profiles">
+      <a href="https://github.com/afshinfs" aria-label="GitHub" title="GitHub"><img src="/assets/github-mark.png" alt="" width="28" height="28"></a>
+      <a href="https://suno.com/@afshinf" aria-label="Suno" title="Suno"><img src="/assets/suno-mark.png" alt="" width="28" height="28"></a>
+      <a href="https://www.linkedin.com/in/afshin-fouladi/" aria-label="LinkedIn" title="LinkedIn"><img src="/assets/linkedin-mark.png" alt="" width="28" height="28"></a>
+      <a href="https://x.com/AfshinSemnan" aria-label="X" title="X"><img src="/assets/x-mark.png" alt="" width="28" height="28"></a>
+    </div></div></footer>
 </body>
 </html>
