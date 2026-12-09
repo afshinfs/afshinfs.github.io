@@ -35,7 +35,7 @@ PUBLICATION_TYPES = {
 }
 
 
-def publication_rows(record):
+def sorted_publications(record):
     publications = []
     seen_dois = set()
     for group in record["group"]:
@@ -76,21 +76,28 @@ def publication_rows(record):
             parts = urlsplit(url)
             if parts.scheme not in {"http", "https"} or not parts.hostname:
                 url = ""
-        label = f'Read {title}'
+        publications.append((date_key, title, metadata, url))
+    if not publications:
+        raise ValueError("ORCID returned no public publications")
+    publications.sort(key=lambda item: item[1].casefold())
+    publications.sort(key=lambda item: item[0], reverse=True)
+    return publications
+
+
+def publication_rows(publications, heading):
+    rows = []
+    for _, title, metadata, url in publications:
+        label = f"Read {title}"
         link = (
             f'<a class="paper-link" href="{escape(url)}" aria-label="{escape(label)}">View publication ↗</a>'
             if url else ""
         )
         row = (
-            f'<li><div><h2 dir="auto">{escape(title)}</h2>'
+            f'<li><div><{heading} dir="auto">{escape(title)}</{heading}>'
             f'<p>{escape(metadata)}</p></div>{link}</li>'
         )
-        publications.append((date_key, title, row))
-    if not publications:
-        raise ValueError("ORCID returned no public publications")
-    publications.sort(key=lambda item: item[1].casefold())
-    publications.sort(key=lambda item: item[0], reverse=True)
-    return "\n".join(f"        {row}" for _, _, row in publications)
+        rows.append(f"        {row}")
+    return "\n".join(rows)
 
 
 def main():
@@ -106,8 +113,19 @@ def main():
         with urlopen(request, timeout=30) as response:
             record = json.load(response)
 
-    rows = publication_rows(record)
-    homepage = (args.site_dir / "index.html").read_text(encoding="utf-8")
+    publications = sorted_publications(record)
+    rows = publication_rows(publications, "h2")
+    selected_rows = publication_rows(publications[:5], "h3")
+    homepage_path = args.site_dir / "index.html"
+    homepage = homepage_path.read_text(encoding="utf-8")
+    homepage, replacements = re.subn(
+        r'(<ul class="papers" id="selected-publications">).*?(</ul>)',
+        lambda match: f"{match[1]}\n{selected_rows}\n      {match[2]}",
+        homepage,
+        flags=re.DOTALL,
+    )
+    if replacements != 1:
+        raise ValueError("Expected one selected publications list on the homepage")
     theme = homepage.split("<style>", 1)[1].split("</style>", 1)[0]
     html = f"""<!doctype html>
 <html lang="en-AU">
@@ -156,6 +174,7 @@ def main():
     output = args.site_dir / "publications" / "index.html"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(html, encoding="utf-8")
+    homepage_path.write_text(homepage, encoding="utf-8")
     build_persian_pages(args.site_dir)
 
 
