@@ -156,7 +156,7 @@ nav .language-switch {
 }
 :is(#academic-experience,#qualifications) .card h3 {grid-row: 1 / span 3; color: var(--ocean)}
 :is(#academic-experience,#qualifications) .card p {grid-column: 2; margin: 0 0 .25rem}
-:is(#academic-experience,#qualifications) .card p:first-of-type, .project-grid p:first-of-type {font-weight: 600; color: var(--accent)}
+#academic-experience .card p:first-of-type, #qualifications .card .specialisation, .project-grid p:first-of-type {font-weight: 600; color: var(--accent)}
 .project-group:last-child .card p:first-of-type {font-weight: 400; color: var(--muted)}
 .project-group > h3 {margin-block-end: 1rem; color: var(--accent); font-size: 1.25rem}
 .project-grid .card .icon-link {font-weight: 600; font-size: .91rem; text-decoration: none}
@@ -304,13 +304,13 @@ nav .language-switch {
       <div class="grid">
         <article class="card">
           <h3>PhD in Civil Engineering</h3>
-          <p>Water Engineering &amp; Hydraulic Structures</p>
+          <p class="specialisation">Water Engineering &amp; Hydraulic Structures</p>
           <p>RMIT University, Melbourne, Australia · 2019–2023</p>
           <p>Research topic: Cost-Effective Flood Mitigation Strategies: Implementation Requirements</p>
         </article>
         <article class="card">
           <h3>MSc in Civil Engineering</h3>
-          <p>Water Engineering</p>
+          <p class="specialisation">Water Engineering</p>
           <p>Ferdowsi University of Mashhad, Iran · 2011–2014</p>
           <p>Research topic: Investigation of Knickpoint Migration in Rivers and Stabilisation Methods</p>
         </article>
