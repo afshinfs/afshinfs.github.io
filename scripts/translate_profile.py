@@ -5,6 +5,10 @@ from html.parser import HTMLParser
 
 
 FA = {
+    "Career": "سوابق",
+    "Research": "پژوهش",
+    "Projects": "طرح‌ها",
+    "Papers": "مقالات",
     "About": "درباره من",
     "Afshin Fouladi": "افشین فولادی",
     "Afshin Fouladi | Flood Risk and Disaster Resilience": "افشین فولادی | ریسک سیلاب و تاب‌آوری در برابر سوانح",
