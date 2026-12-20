@@ -227,14 +227,39 @@ nav .language-switch {
 }
 
 
-  </style>
+  #theme-toggle {
+  background:var(--white); color:var(--ink); border:1px solid var(--line);
+  border-radius:50%; width:2.5rem; height:2.5rem; padding:0; cursor:pointer;
+  font:1.45rem/1 system-ui,sans-serif;
+}
+#theme-toggle:hover {color:var(--accent);border-color:currentColor}
+#theme-toggle:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+#theme-toggle span::before {content:"☾"}
+[data-theme=dark] #theme-toggle span::before {content:"☀"}
+@media (max-width:820px) {
+  nav #theme-toggle {position:absolute;inset-inline-end:4.3rem;top:.75rem}
+  .nav .brand {max-width:calc(100% - 7.25rem)}
+}
+:root[data-theme=dark] {
+  color-scheme:dark; --ink:#e4eef1; --muted:#b7ccd3; --accent:#8ee1cc;
+  --line:#3a535d; --paper:#101b22; --white:#192930; --shadow:none;
+}
+[data-theme=dark] :is(.papers,nav details div,.skip) {background:var(--white)}
+[data-theme=dark] :is(#academic-experience,#qualifications) .card h3 {color:var(--ink)}
+[data-theme=dark] :is(.paper-link,nav .language-switch,#contact) {background:#22363e;color:var(--accent);border-color:var(--line)}
+[data-theme=dark] .paper-link:hover {background:#194851}
+[data-theme=dark] .under > a:first-child {background:#194851}
+[data-theme=dark] :is(.icon-link,.footer-profiles) img {background:white;border-radius:4px;padding:2px;box-sizing:content-box}
+[data-theme=dark] a:focus-visible {outline-color:var(--mint)}
+</style>
+  <script src="/assets/color-theme.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="../">Afshin Fouladi</a>
-      <nav aria-label="Main navigation"><a href="../#publications">Selected publications</a><a class="language-switch" href="../fa/publications/" lang="fa" hreflang="fa">فارسی</a></nav>
+      <nav aria-label="Main navigation"><a href="../#publications">Recent Publications</a><a class="language-switch" href="../fa/publications/" lang="fa" hreflang="fa">فارسی</a><button id="theme-toggle" type="button" hidden><span aria-hidden="true"></span></button></nav>
     </div>
   </header>
   <main class="wrap publication-list" id="main">

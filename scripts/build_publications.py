@@ -142,13 +142,14 @@ def main():
     .orcid-profile-mark{{vertical-align:-.15em;margin-inline-end:.3em}}
     .publication-list .papers h2{{font:700 1.12rem/1.4 system-ui,sans-serif;letter-spacing:normal}}
   </style>
+  <script src="/assets/color-theme.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="../">Afshin Fouladi</a>
-      <nav aria-label="Main navigation"><a href="../#publications">Selected publications</a><a class="language-switch" href="../fa/publications/" lang="fa" hreflang="fa">فارسی</a></nav>
+      <nav aria-label="Main navigation"><a href="../#publications">Recent Publications</a><a class="language-switch" href="../fa/publications/" lang="fa" hreflang="fa">فارسی</a><button id="theme-toggle" type="button" hidden><span aria-hidden="true"></span></button></nav>
     </div>
   </header>
   <main class="wrap publication-list" id="main">

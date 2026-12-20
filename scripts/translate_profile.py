@@ -8,7 +8,7 @@ FA = {
     "Career": "سوابق",
     "Research": "پژوهش",
     "Projects": "طرح‌ها",
-    "Papers": "مقالات",
+    "Publications": "آثار منتشرشده",
     "About": "درباره من",
     "Afshin Fouladi": "افشین فولادی",
     "Afshin Fouladi | Flood Risk and Disaster Resilience": "افشین فولادی | ریسک سیلاب و تاب‌آوری در برابر سوانح",
@@ -97,7 +97,10 @@ FA = {
     "SIAVASH–FARHAD QGIS plugin": "افزونه سیاوش و فرهاد برای QGIS",
     "A companion plugin developed to bring flood hazard and risk mapping into QGIS workflows.": "افزونه‌ای برای تهیه نقشه‌های مخاطره و ریسک سیلاب در محیط QGIS.",
     "Publications": "آثار منتشرشده",
-    "Selected publications": "گزیده آثار منتشرشده",
+    "Recent Publications": "تازه‌ترین آثار منتشرشده",
+    "Afshin Fouladi | Flood Risk Research & WebGIS": "افشین فولادی | پژوهش در زمینه ریسک سیلاب و وب‌جی‌آی‌اس",
+    "Explore my research on flood risk, water resources engineering and disaster resilience, including publications, research projects and the SIAVASH–FARHAD WebGIS.": "با پژوهش‌های من در زمینه ریسک سیلاب، مهندسی منابع آب و تاب‌آوری در برابر سوانح، آثار منتشرشده، پروژه‌ها و سامانه وب‌جی‌آی‌اس سیاوش و فرهاد آشنا شوید.",
+    "Afshin Fouladi presenting at the 2023 Floodplain Management Australia National Conference in Sydney.": "ارائه افشین فولادی در کنفرانس ملی مدیریت سیلاب‌دشت استرالیا در سیدنی در سال ۲۰۲۳.",
     "I publish as Afshin Fouladi Semnan.": "آثار علمی من با نام افشین فولادی سمنان منتشر می‌شوند.",
     "Read paper ↗": "مطالعه مقاله ↗",
     "All publications": "همه آثار منتشرشده",
@@ -151,7 +154,11 @@ class PersianPage(HTMLParser):
                     attrs[name] = "مطالعهٔ " + attrs[name].removeprefix("Read ")
                 else:
                     attrs[name] = FA.get(attrs[name], attrs[name])
-        if attrs.get("name") == "description":
+        if attrs.get("property") == "og:url":
+            attrs["content"] = self.canonical
+        if attrs.get("property") == "og:locale":
+            attrs["content"] = "fa_IR"
+        if attrs.get("name") == "description" or attrs.get("property", "").startswith("og:"):
             attrs["content"] = FA.get(attrs["content"], attrs["content"])
         if tag == "style":
             self.in_style = True
